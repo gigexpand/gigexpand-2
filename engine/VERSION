@@ -1,0 +1,5 @@
+# GigExpand engine version pin. Read by build-engine.sh / build-engine.ps1 and by CI.
+# RCLONE_VERSION must match the `require github.com/rclone/rclone` line in go.mod.
+RCLONE_VERSION=v1.76.0
+ENGINE_VERSION=v1.76.0-gigexpand
+GO_VERSION=1.27.5

@@ -1,0 +1,17 @@
+# Weekly update checks. The rclone engine (engine/go.mod) is pinned on purpose
+# (trimmed build, ADRs) and is updated by hand, so Go modules are not listed.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      npm-minor-patch: { update-types: [minor, patch] }
+  - package-ecosystem: cargo
+    directory: /src-tauri
+    schedule: { interval: weekly }
+    groups:
+      cargo-minor-patch: { update-types: [minor, patch] }

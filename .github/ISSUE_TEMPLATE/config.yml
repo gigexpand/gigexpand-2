@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem (privately)
+    url: https://github.com/gigexpand/gigexpand-2/security/advisories/new
+    about: Please don't report security problems in public issues. See SECURITY.md (or e-mail getgigexpand@gmail.com).
+  - name: Support by e-mail
+    url: mailto:getgigexpand@gmail.com
+    about: Questions about using GigExpand.

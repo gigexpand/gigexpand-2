@@ -1,0 +1,18 @@
+name: Feature request
+description: Suggest an idea for GigExpand.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: What would you like to do?
+      description: "As a user, I want ..., so that ..."
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter to you?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything you do today instead?

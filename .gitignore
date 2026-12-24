@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Engine sidecars are built by engine/build-engine.* (never committed)
+src-tauri/binaries/*
+!src-tauri/binaries/.gitkeep
+engine/rclone
+engine/rclone.exe
+
+# Logs, local settings, editor and OS files
+*.log
+.env
+.env.*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+coverage/
